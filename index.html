@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Vowel Calculater</h1>
+    <p>Enter a word</p>
+    <form action="/count" method="POST">
+        <label>Input Word</label>
+        <input type="string" name="word" placeholder="ex-apple" required>
+        <button type="submit">Count</button>
+    </form>
+    {% if vowels %}
+    <div class="result">
+        <h2>Number of vowels: {{vowels}}</h2>
+    </div>
+    {% endif %}
+</body>
+</html>
